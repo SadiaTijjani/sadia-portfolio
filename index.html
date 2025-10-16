@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sadia Tijjani | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Hi, I'm Sadia Tijjani 👋</h1>
+    <p>Computer Science & Economics major | Mount Holyoke College</p>
+    <!-- Button that toggles the chatbot visibility -->
+    <button id="chatBtn">Chat with my digital twin 🤖</button>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I'm passionate about solving real-world problems through code...</p>
+      <!-- Encouraging others to interact with the chatbot -->
+      <p>Learn more about me by asking my digital twin anything in relation to my background, skills, projects, or even interests</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li>🚗Nearest Parking Lot Finder (Python, JS)</li>
+        <li>⚖️Know Your Rights App (HTML, CSS, Python, JS)</li>
+        <li>🟩🟨Recreated New York Times Wordle (Java, Data Structures)</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:tijja24s@mtholyoke.edu">tijja24s@mtholyoke.edu</a></p>
+      <p><a href="https://www.linkedin.com/in/sadiatijjani/">LinkedIn</a> | <a href="https://github.com/SadiaTijjani/sadia-portfolio.git">GitHub</a></p>
+    </section>
+  </main>
+
+  <!-- Chatbot box -->
+  <div id="chatbox" class="hidden">
+    <!-- This is where the chat messages will appear -->
+    <div id="chatlog"></div>
+    <!-- Typing indicator (hidden until the bot "types") -->
+    <div id="typing" class="hidden">Digital Sadia is typing<span id="dots">...</span></div>
+    <!-- User input field for typing messages -->
+    <input id="userInput" placeholder="Ask me about Sadia...">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
